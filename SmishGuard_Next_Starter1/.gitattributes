@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Keep the curated CSV byte-identical to the model's recorded dataset checksum.
+data/processed/sms_cleaned.csv -text

@@ -1,0 +1,140 @@
+{
+  "synthetic": true,
+  "note": "Hand-authored regression examples, not a real-world accuracy benchmark.",
+  "cases": [
+    {
+      "case": "dotted_title",
+      "text": "I spoke to Mr.Smith yesterday.",
+      "category": "unknown",
+      "risk": "no_strong_indicators",
+      "urls": [],
+      "flags": [],
+      "reasons": [
+        "Available local checks found no strong threat indicators; this does not establish safety."
+      ]
+    },
+    {
+      "case": "dotted_thanks",
+      "text": "sure.thanks for the help",
+      "category": "personal",
+      "risk": "no_strong_indicators",
+      "urls": [],
+      "flags": [],
+      "reasons": [
+        "Available local checks found no strong threat indicators; this does not establish safety."
+      ]
+    },
+    {
+      "case": "substring_chase",
+      "text": "Your order details: https://purchase-orders.com",
+      "category": "unknown",
+      "risk": "insufficient_evidence",
+      "urls": [
+        "https://purchase-orders.com"
+      ],
+      "flags": [],
+      "reasons": [
+        "There is not enough verified evidence to assess this message's destination or content."
+      ]
+    },
+    {
+      "case": "substring_apple",
+      "text": "See https://pineapple.com",
+      "category": "unknown",
+      "risk": "insufficient_evidence",
+      "urls": [
+        "https://pineapple.com"
+      ],
+      "flags": [],
+      "reasons": [
+        "There is not enough verified evidence to assess this message's destination or content."
+      ]
+    },
+    {
+      "case": "new_number",
+      "text": "Hi mom, this is my new number",
+      "category": "personal",
+      "risk": "suspicious",
+      "urls": [],
+      "flags": [],
+      "reasons": [
+        "Message claims to be a family member using a new number or a lost/broken phone. Verify through a previously known contact method; this pattern alone does not prove a scam."
+      ]
+    },
+    {
+      "case": "toll_io",
+      "text": "E-ZPass: Your toll balance is due. Pay now at https://toll-payment.example.io/pay",
+      "category": "account_notification",
+      "risk": "suspicious",
+      "urls": [
+        "https://toll-payment.example.io/pay"
+      ],
+      "flags": [],
+      "reasons": [
+        "Message requests toll payment or reports a toll balance due and includes a link. Independently check the toll operator's official app or website; the sender and link are not authenticated."
+      ]
+    },
+    {
+      "case": "ordinary_io",
+      "text": "Please read the engineering notes at https://example.io",
+      "category": "unknown",
+      "risk": "insufficient_evidence",
+      "urls": [
+        "https://example.io"
+      ],
+      "flags": [],
+      "reasons": [
+        "There is not enough verified evidence to assess this message's destination or content."
+      ]
+    },
+    {
+      "case": "toll_receipt",
+      "text": "E-ZPass: Payment received. Receipt available in the app.",
+      "category": "account_notification",
+      "risk": "no_strong_indicators",
+      "urls": [],
+      "flags": [],
+      "reasons": [
+        "Available local checks found no strong threat indicators; this does not establish safety."
+      ]
+    },
+    {
+      "case": "legitimate_promotion",
+      "text": "Weekend sale: 20% off. Opt out any time.",
+      "category": "promotion",
+      "risk": "no_strong_indicators",
+      "urls": [],
+      "flags": [],
+      "reasons": [
+        "Available local checks found no strong threat indicators; this does not establish safety."
+      ]
+    },
+    {
+      "case": "never_share_otp",
+      "text": "Your OTP is 123456. Never share your OTP.",
+      "category": "account_notification",
+      "risk": "no_strong_indicators",
+      "urls": [],
+      "flags": [],
+      "reasons": [
+        "Available local checks found no strong threat indicators; this does not establish safety."
+      ]
+    },
+    {
+      "case": "disguised",
+      "text": "Your parcel is held. Visit hxxps://parcel-check[.]com to pay.",
+      "category": "account_notification",
+      "risk": "suspicious",
+      "urls": [
+        "https://parcel-check.com"
+      ],
+      "flags": [
+        "Link spelling is obfuscated; normalized for inspection without opening it."
+      ],
+      "reasons": [
+        "Message contains a disguised URL or invisible/directional characters",
+        "Link spelling is obfuscated; normalized for inspection without opening it."
+      ]
+    }
+  ]
+}

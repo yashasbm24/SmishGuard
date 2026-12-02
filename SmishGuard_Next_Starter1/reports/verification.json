@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-12-02T19:18:19.505781+00:00",
+  "python": "3.14.7",
+  "dependencies": {
+    "streamlit": "1.66.1",
+    "requests": "2.34.2",
+    "beautifulsoup4": "4.15.0",
+    "tldextract": "5.4.0",
+    "python-dotenv": "1.2.4"
+  },
+  "tests_run": 100,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "model_sha256": "80973013f1c6d35aa447564925ba2944a363ed2402e87409444b84fad6a22db6",
+  "original_model_preserved": true,
+  "live_openai_tested": false,
+  "live_urlscan_tested": false,
+  "http_browser_server_verified": false,
+  "ui_verification": "Four Streamlit AppTest flows passed; local HTTP server did not respond in the restricted execution host. Launch manually using run.ps1.",
+  "limitations": [
+    "Hosted AI tests mock provider HTTP; no API keys configured.",
+    "Synthetic diagnostic pass rates are not real-world accuracy.",
+    "Only DemoBank currently includes paired HTML snapshots.",
+    "Static script comparison does not inspect external script contents or execute JavaScript."
+  ],
+  "version": "0.2.1",
+  "curated_dataset_sha256": "d524f52f3d2b9db021dcca29163f620af9b4302eab8ec48ca1a0ccd9d17e912b",
+  "training_reproduction": "Temporary full retraining produced a byte-identical JSON model; runtime weights unchanged.",
+  "grouped_evaluation": "Not independently reproduced; exact grouped split method and output required before reporting a score."
+}
