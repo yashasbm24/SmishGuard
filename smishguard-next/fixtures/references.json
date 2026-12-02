@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "note": "Curated configuration, never inferred from message history. Only synthetic DemoBank includes an HTML snapshot; real domain sources checked independently 2026-12-02.",
+  "references": [
+    {
+      "brand": "DemoBank",
+      "aliases": [
+        "demo bank"
+      ],
+      "domains": [
+        "demo-bank.example.invalid"
+      ],
+      "login_url": "https://demo-bank.example.invalid/login",
+      "verified": false,
+      "verified_at": null,
+      "reference_html_path": "reference_bank.html",
+      "synthetic": true,
+      "notes": "SIMULATED fixture. Reserved .invalid domain; never submitted to a provider."
+    },
+    {
+      "brand": "PayPal",
+      "aliases": [],
+      "domains": [
+        "paypal.com"
+      ],
+      "login_url": "https://www.paypal.com/us/signin",
+      "verified": true,
+      "verified_at": "2026-12-02T00:00:00Z",
+      "reference_html_path": null,
+      "synthetic": false,
+      "notes": "Known first-party domain checked from official public page; not an exhaustive list of approved authentication/payment providers. No HTML snapshot yet.",
+      "source_urls": [
+        "https://www.paypal.com/us/signin"
+      ]
+    },
+    {
+      "brand": "Chase",
+      "aliases": [
+        "JPMorgan Chase"
+      ],
+      "domains": [
+        "chase.com"
+      ],
+      "login_url": "https://www.chase.com/",
+      "verified": true,
+      "verified_at": "2026-12-02T00:00:00Z",
+      "reference_html_path": null,
+      "synthetic": false,
+      "notes": "Known first-party domain checked from official public page; not an exhaustive list of approved authentication/payment providers. No HTML snapshot yet.",
+      "source_urls": [
+        "https://www.chase.com/"
+      ]
+    },
+    {
+      "brand": "Bank of America",
+      "aliases": [
+        "BofA",
+        "BOA"
+      ],
+      "domains": [
+        "bankofamerica.com"
+      ],
+      "login_url": "https://www.bankofamerica.com/",
+      "verified": true,
+      "verified_at": "2026-12-02T00:00:00Z",
+      "reference_html_path": null,
+      "synthetic": false,
+      "notes": "Known first-party domain checked from official public page; not an exhaustive list of approved authentication/payment providers. No HTML snapshot yet.",
+      "source_urls": [
+        "https://www.bankofamerica.com/"
+      ]
+    }
+  ]
+}
