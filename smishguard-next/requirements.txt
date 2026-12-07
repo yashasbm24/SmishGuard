@@ -1,6 +1,0 @@
-# Runtime dependencies only. Python 3.11+; verified locally with Python 3.14.
-streamlit==1.66.1
-requests==2.34.2
-beautifulsoup4==4.15.0
-tldextract==5.4.0
-python-dotenv==1.2.4

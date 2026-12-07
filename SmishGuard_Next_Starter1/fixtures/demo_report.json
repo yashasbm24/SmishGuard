@@ -1,6 +1,0 @@
-{
-  "fixture_note": "Synthetic teaching example. This is not a real urlscan.io response or a live safety verdict.",
-  "task": {"url": "https://demo.example.invalid/start"},
-  "page": {"url": "https://demo.example.invalid/login", "domain": "demo.example.invalid", "title": "Account Verification Demo"},
-  "verdicts": {"urlscan": {"malicious": true, "score": 90, "categories": ["phishing"]}}
-}

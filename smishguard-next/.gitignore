@@ -1,8 +1,0 @@
-.env
-.venv/
-__pycache__/
-*.pyc
-data/*.sqlite3*
-data/*.db*
-reports/live_*
-*.log
