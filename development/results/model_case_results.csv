@@ -1,0 +1,67 @@
+CATEGORY,EXPECTED,MODEL_B,MODEL_D,MODEL_E,E_SMISHING_SCORE,PIPELINE_E,POLICY,TEXT,B_OK,D_OK,E_OK,PIPELINE_OK
+ham: personal,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,"Hey, are you coming over for dinner tonight?",True,True,True,True
+ham: personal,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,"Running 10 min late, save me a seat",True,True,True,True
+ham: personal,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,Happy birthday!! Hope you have an amazing day,True,True,True,True
+ham: personal,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,Can you pick up milk on the way home?,True,True,True,True
+ham: personal,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,"Mom, I landed safely. Will call you after I get my bags",True,True,True,True
+ham: personal,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,Did you finish the assignment for AIT 626?,True,True,True,True
+ham: shared link,ham,smishing,smishing,spam,0.4613635555156629,possible_spam,P6_unverified_link,Here are the photos from Saturday https://photos.app.goo.gl/x8Fk2,False,False,False,False
+ham: shared link,ham,smishing,smishing,spam,0.4544301237931253,possible_spam,P6_unverified_link,lol watch this https://youtu.be/dQw4w9WgXcQ,False,False,False,False
+ham: shared link,ham,smishing,smishing,spam,0.4545288565638609,possible_spam,P6_unverified_link,This is the restaurant I told you about https://maps.app.goo.gl/abc12,False,False,False,False
+ham: shared link,ham,smishing,smishing,smishing,0.5682374464359854,possible_smishing,P6_unverified_link,Zoom link for 3pm: https://gmu.zoom.us/j/9876543210,False,False,False,False
+ham: shared link,ham,smishing,smishing,spam,0.32253777701123953,possible_spam,P6_unverified_link,Found the apartment listing https://www.zillow.com/homedetails/123,False,False,False,False
+ham: shared link,ham,smishing,smishing,smishing,0.608759171916375,possible_smishing,P6_unverified_link,Slides are here https://docs.google.com/presentation/d/1aBc,False,False,False,False
+ham: transactional,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,Your Wells Fargo verification code is 482913. Do not share this code with anyone.,True,True,True,True
+ham: transactional,ham,smishing,smishing,smishing,0.5811450578518931,possible_smishing,P7_nlp_fallback,G-552913 is your Google verification code.,False,False,False,False
+ham: transactional,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,Your Amazon package was delivered. It was handed directly to a resident.,True,True,True,True
+ham: transactional,ham,smishing,smishing,smishing,0.5670146921482542,possible_smishing,P7_nlp_fallback,Reminder: Your dental appointment is on Tue Dec 9 at 2:30 PM. Reply C to confirm.,False,False,False,False
+ham: transactional,ham,spam,spam,spam,0.47560328267815744,possible_spam,P7_nlp_fallback,Chase: A $42.17 debit card purchase at TARGET was made on 12/06. Not you? Call the number on the back of your card.,False,False,False,False
+ham: transactional,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,Your Uber is arriving in 3 minutes. Look for a white Toyota Camry.,True,True,True,True
+ham: transactional,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,Your prescription is ready for pickup at CVS Pharmacy on Main St.,True,True,True,True
+ham: transactional,ham,smishing,smishing,smishing,0.5378963265682856,possible_smishing,P7_nlp_fallback,Thanks for your payment of $65.00 to Verizon. Confirmation #A7781.,False,False,False,False
+spam: promo with link,spam,smishing,smishing,spam,0.45671980924520805,likely_spam,P4_spam_evidence,Gap Factory: Your text-only bonus 25% off is here. Code GFPLUS. Use it on new winter styles up to 75% off. Excl apply. https://smsgapfactory.com/a4jJNMqdZ81V,False,False,True,True
+spam: promo with link,spam,spam,spam,spam,0.381283456840816,likely_spam,P4_spam_evidence,Old Navy: 50% off everything today only! Shop now https://oldnavy.com/s/x8Fk2 Reply STOP to opt out,True,True,True,True
+spam: promo with link,spam,spam,spam,spam,0.24957234380876436,likely_spam,P4_spam_evidence,Target Circle: Your weekly deals are live. Save 30% on home essentials. https://tgt.biz/abc123 Txt STOP to end,True,True,True,True
+spam: promo with link,spam,spam,spam,spam,0.2693969657071371,likely_spam,P4_spam_evidence,Domino's: Large 3-topping pizzas $9.99 this weekend. Order: https://dpz.com/x1 Reply STOP to unsubscribe,True,True,True,True
+spam: promo with link,spam,spam,smishing,spam,0.3700571382616926,likely_spam,P4_spam_evidence,Sephora: Beauty Insider sale starts now - up to 20% off with code SAVINGS. https://sephora.com/s/Qw3,True,False,True,True
+spam: promo with link,spam,smishing,smishing,smishing,0.5428896987295608,possible_smishing,P6_unverified_link,Ulta: Your birthday gift is waiting! Redeem in store or online https://ulta.co/bday22 Reply STOP to quit,False,False,False,False
+spam: promo with link,spam,spam,spam,spam,0.3001854885037143,likely_spam,P4_spam_evidence,Nike: Members get early access to the winter drop. Shop now: https://nike.com/l/aZ91,True,True,True,True
+spam: promo with link,spam,spam,spam,spam,0.3802588330839919,likely_spam,P4_spam_evidence,Best Buy: Deals of the day are here. Save up to $200 on laptops. https://bby.me/x7Kq Reply STOP to end,True,True,True,True
+spam: promo no link,spam,spam,spam,spam,0.2649358943943856,likely_spam,P4_spam_evidence,Starbucks: Double Stars all day Wednesday! Order ahead in the app. Reply STOP to opt out,True,True,True,True
+spam: promo no link,spam,spam,spam,spam,0.2204534318550896,likely_spam,P4_spam_evidence,Flash sale at Macy's: extra 40% off coats today only. Txt STOP to cancel,True,True,True,True
+spam: promo no link,spam,spam,spam,spam,0.2616258798599398,possible_spam,P7_nlp_fallback,Planet Fitness: Join this week for $1 down and $10/month. Offer ends Sunday.,True,True,True,True
+spam: promo no link,spam,ham,ham,ham,,possible_ham,P7_nlp_fallback,Get 2 large pizzas for $14.99 this weekend only at Papa John's. Use code 2FOR1499,False,False,False,False
+spam: promo no link,spam,spam,spam,spam,0.20795507107139044,likely_spam,P4_spam_evidence,Vote Smith for city council on Nov 4! Every vote counts. Reply STOP to unsubscribe,True,True,True,True
+spam: old style,spam,spam,spam,spam,0.3421800301678811,possible_spam,P7_nlp_fallback,WINNER!! Txt WIN to 80086 for your chance to win a free holiday. 18+ only. T&Cs apply,True,True,True,True
+spam: old style,spam,spam,spam,spam,0.13358971372951656,possible_spam,P7_nlp_fallback,Free ringtones! Text TONES to 87131 now. Std msg rates apply,True,True,True,True
+spam: old style,spam,spam,spam,spam,0.20361961051594113,possible_spam,P7_nlp_fallback,Hot singles in your area want to chat. Text CHAT to 69888,True,True,True,True
+smishing: delivery,smishing,smishing,smishing,smishing,0.6208455916093383,possible_smishing,P6_unverified_link,USPS: Your parcel is held due to an unpaid shipping fee of $1.99. Pay within 24 hours: https://usps-parcel-care.com/pay,True,True,True,True
+smishing: delivery,smishing,smishing,smishing,smishing,0.7150452809180776,possible_smishing,P6_unverified_link,FedEx: Your shipment is on hold. Confirm your address here: https://fedex-redeliver.site/x,True,True,True,True
+smishing: delivery,smishing,smishing,smishing,smishing,0.6170051135477017,possible_smishing,P6_unverified_link,DHL: We attempted delivery but nobody was home. Reschedule: https://dhl-reschedule.top/k2,True,True,True,True
+smishing: bank/account,smishing,smishing,smishing,smishing,0.742729481473756,possible_smishing,P3_smishing_evidence,Chase: We detected unusual activity on your account. Your access has been limited. Log in to restore: https://chase-account-verify.info,True,True,True,True
+smishing: bank/account,smishing,smishing,smishing,smishing,0.767670857067362,possible_smishing,P6_unverified_link,Wells Fargo: Your card has been suspended. Reactivate now at https://wf-card-restore.com,True,True,True,True
+smishing: bank/account,smishing,smishing,smishing,smishing,0.647606646150501,possible_smishing,P6_unverified_link,"Apple ID: Your Apple ID was used to sign in on a new device. If this wasn't you, secure it at https://appleid-secure.link",True,True,True,True
+smishing: bank/account,smishing,smishing,smishing,smishing,0.5641273630531853,possible_smishing,P6_unverified_link,PayPal: We noticed unusual activity. Log in to restore access: https://paypal-resolution.info,True,True,True,True
+smishing: government/toll,smishing,smishing,smishing,smishing,0.5546983332316497,possible_smishing,P6_unverified_link,E-ZPass: You have an outstanding toll balance of $6.85. Pay now to avoid a $50 late fee: https://ezpass-billing-center.top,True,True,True,True
+smishing: government/toll,smishing,smishing,smishing,smishing,0.6795538927695248,possible_smishing,P6_unverified_link,"IRS: You are eligible for a tax refund of $1,240.18. Submit your details: https://irs-refund-status.online",True,True,True,True
+smishing: government/toll,smishing,smishing,smishing,smishing,0.528462462123373,possible_smishing,P3_smishing_evidence,DMV: Final notice. Your license will be suspended. Settle outstanding fines: https://dmv-gov-pay.online,True,True,True,True
+smishing: prize/subscription,smishing,smishing,smishing,smishing,0.916395634144303,possible_smishing,P6_unverified_link,Congratulations! You have won a $1000 Walmart gift card. Claim your reward: https://walmart-winner-claim.xyz,True,True,True,True
+smishing: prize/subscription,smishing,smishing,smishing,smishing,0.6292250857437693,possible_smishing,P6_unverified_link,Netflix: Your payment was declined and your membership will be suspended. Update billing: https://netflix-renew-billing.com,True,True,True,True
+smishing: no link,smishing,ham,ham,ham,,likely_smishing,P2_hard_indicator,"Hi Mom, I dropped my phone, this is my new number. Can you send me $400 urgently? I'll pay you back tomorrow.",False,False,False,True
+smishing: no link,smishing,smishing,smishing,smishing,0.6059682334794767,likely_smishing,P2_hard_indicator,"Hi, this is Mike from your bank's fraud team. We just sent you a verification code. Please share the code with me.",True,True,True,True
+smishing: no link,smishing,smishing,spam,smishing,0.5247367504811167,possible_smishing,P7_nlp_fallback,"Amazon: An order of an iPhone 15 Pro for $1,199 was placed. If you did not make this purchase, call 1-888-555-0142 immediately.",True,False,True,True
+smishing: no link,smishing,smishing,smishing,smishing,0.7457267610579142,possible_smishing,P7_nlp_fallback,Your Social Security number has been suspended due to suspicious activity. Call 202-555-0188 now to avoid arrest.,True,True,True,True
+smishing: job/crypto/chat,smishing,spam,spam,spam,0.33637834557022084,possible_spam,P7_nlp_fallback,"Hello, I'm a recruiter from Indeed. Remote job paying $300-$500 per day, only 30 min of your time. Reply YES to learn more.",False,False,False,False
+smishing: job/crypto/chat,smishing,ham,ham,ham,,possible_ham,P7_nlp_fallback,"Hi, is this Jessica? We met at the conference last week. I made 40% returns trading crypto, I can show you how.",False,False,False,False
+smishing: job/crypto/chat,smishing,smishing,smishing,smishing,0.7784128753705193,possible_smishing,P3_smishing_evidence,Your Coinbase account is locked. Verify your identity to withdraw funds: https://coinbase-unlock.app,True,True,True,True
+edge: obfuscated,smishing,smishing,smishing,smishing,0.6147660716697442,possible_smishing,P6_unverified_link,Ver1fy y0ur acc0unt n0w or it w1ll be susp3nded: https://bank-secure.co/v,True,True,True,True
+edge: obfuscated,smishing,spam,spam,spam,0.4349979750044459,possible_spam,P7_nlp_fallback,Chase alert: unusual login. Verify at chase-security[.]com/login,False,False,False,False
+edge: obfuscated,smishing,spam,spam,smishing,0.5335506016588383,possible_smishing,P6_unverified_link,U S P S: p a c k a g e held. Pay fee at hxxps://usps-fee.top,False,False,True,True
+edge: non-English,smishing,smishing,smishing,spam,0.4971555850585393,possible_spam,P6_unverified_link,Correos: Su paquete no pudo ser entregado. Pague la tarifa de envío aquí: https://correos-envio.top,True,True,False,False
+edge: non-English,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,¿Vienes a cenar esta noche? Te espero a las 8,True,True,True,True
+edge: non-English,smishing,smishing,smishing,smishing,0.5888258313851911,possible_smishing,P6_unverified_link,Votre compte bancaire est suspendu. Vérifiez vos informations: https://banque-verif.fr,True,True,True,True
+edge: very short,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,ok,True,True,True,True
+edge: very short,ham,ham,ham,ham,,possible_ham,P7_nlp_fallback,call me,True,True,True,True
+edge: very short,smishing,smishing,smishing,smishing,0.7046451190053061,possible_smishing,P3_smishing_evidence,Verify your account now,True,True,True,True
+edge: real brand domain,ham,smishing,smishing,smishing,0.5596063742714383,possible_smishing,P6_unverified_link,Your Chase statement is ready. View it at https://chase.com/statements,False,False,False,False
+edge: real brand domain,smishing,smishing,smishing,smishing,0.6767585158232607,possible_smishing,P6_unverified_link,Your Chase account is locked. Unlock now at https://chase.com.secure-unlock.info,True,True,True,True
