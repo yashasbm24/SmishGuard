@@ -7,6 +7,8 @@ Developed for AIT 626: Natural Language Processing at George Mason University, T
 This is the V4 version: a two-stage text classifier combined with sender context, sender history, requested-action detection, optional live URL investigation and website comparison, all scored by explainable decision policies.
 
 > Earlier versions (the original app, SmishGuard Next and the Next starter) are in this repository's history, at commit `3a8c6eb`.
+>
+> The V1–V3 development files, notebooks, datasets and the consolidated project report are in [`development/`](development/README.md) and [`docs/`](docs/SmishGuard_Consolidated_Report.md).
 
 ## Quick start
 
